@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Команды</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: system-ui, sans-serif; margin: 0; background: #15171c; color: #e8e8ea; }
+  header { padding: 22px; background: #20242c; border-bottom: 1px solid #353a45; }
+  h1 { margin: 0 0 8px; font-size: 26px; }
+  p { margin: 0; color: #a7aebb; font-size: 14px; }
+  main { padding: 18px 22px 32px; }
+  table { width: 100%; border-collapse: collapse; background: #1d2027; border: 1px solid #313640; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #313640; vertical-align: top; }
+  th { background: #262b34; font-size: 14px; color: #cdd3de; }
+  tr:last-child td { border-bottom: 0; }
+  code { color: #ffb86b; background: #12141a; border: 1px solid #353a45; border-radius: 6px; padding: 2px 6px; white-space: nowrap; }
+  @media (max-width: 620px) {
+    th, td { padding: 10px; font-size: 14px; }
+    code { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Команды</h1>
+  <p>Список команд Twitch TTS-бота. Вводите их в чате канала.</p>
+</header>
+<main>
+  <table>
+    <thead><tr><th>Команды</th><th>Описание</th></tr></thead>
+    <tbody>
+      <tr><td><code>!голос / !голоса</code></td><td>текущий голос; его можно сменить при необходимости</td></tr>
+      <tr><td><code>!голос &lt;номер&gt;</code></td><td>смена голоса</td></tr>
+      <tr><td><code>!голос сброс</code></td><td>случайный голос из доступных</td></tr>
+      <tr><td><code>!дс/!дискорд</code></td><td>ссылка на Discord</td></tr>
+      <tr><td><code>!тг/!телеграм</code></td><td>ссылка на Telegram</td></tr>
+      <tr><td><code>!донат</code></td><td>ссылка для поддержки (донат)</td></tr>
+      <tr><td><code>!чмок @</code></td><td>поцеловать в лобик другого участника чата</td></tr>
+      <tr><td><code>!обнять @</code></td><td>крепко обнять другого участника чата</td></tr>
+      <tr><td><code>!палка</code></td><td>ударить палкой другого участника чата</td></tr>
+      <tr><td><code>!Команды</code></td><td>ссылка на эту страницу со всеми командами</td></tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>
